@@ -1,9 +1,9 @@
 class MavenSnapshot < Formula
   desc "Java-based project management (latest snapshot)"
   homepage "https://maven.apache.org/"
-  url "https://repository.apache.org/content/groups/snapshots/org/apache/maven/apache-maven/4.2.0-SNAPSHOT/apache-maven-4.2.0-20261214.182915-129-bin.tar.gz"
-  version "4.2.0-20261214.182915-129"
-  sha256 "e8bf5b487e22d39f896e5ca699103f7ff9d627df0f02b5129e2e518b78bacb4b"
+  url "https://repository.apache.org/content/groups/snapshots/org/apache/maven/apache-maven/4.2.0-SNAPSHOT/apache-maven-4.2.0-20261215.172352-130-bin.tar.gz"
+  version "4.2.0-20261215.172352-130"
+  sha256 "03246c7f9e1865f1090f746952801190013ace52b59c1aabb04dee0cf5226011"
   license "Apache-2.0"
 
   depends_on "openjdk"
